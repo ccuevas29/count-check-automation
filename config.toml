@@ -1,0 +1,23 @@
+[email]
+recipient = "takeshi.b.takahashi@jp.ricoh.com"
+
+[jobs.JOB1]
+bat_path = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\01.マスタ更新確認\runttl.bat'
+working_dir = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\01.マスタ更新確認'
+log_folder = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\01.マスタ更新確認\log'
+email_subject = "[Alert] Count check mismatch detected - ARMS (マスタ更新確認)"
+validation_type = "pair-match"
+
+[jobs.JOB2]
+bat_path = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\F@LCON\06.マスタ更新確認\runttl.bat'
+working_dir = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\F@LCON\06.マスタ更新確認'
+log_folder = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\F@LCON\06.マスタ更新確認\log'
+email_subject = "[Alert] Count check mismatch detected - F@LCON (マスタ更新確認)"
+validation_type = "pair-match"
+
+[jobs.JOB3]
+bat_path = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\02.部番マスタ取込確認\runttl.bat'
+working_dir = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\02.部番マスタ取込確認'
+log_folder = 'D:\Users\aws-so-150\Desktop\ARMS F@LCON\RIZM対応後バージョン\ARMS\02.部番マスタ取込確認\log'
+email_subject = "[Alert] Count check mismatch detected - ARMS (部番マスタ取込確認)"
+validation_type = "sum-check"
